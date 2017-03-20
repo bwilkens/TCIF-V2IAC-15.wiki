@@ -93,7 +93,7 @@ In de `web.xml` moet geconfigureerd worden op welke URL geluisterd moet worden o
     	<url-pattern>/soap</url-pattern>
     </servlet-mapping>
 
-Verder moet de koppeling met de SOAP servlet (`com.sun.xml.ws.transport.http.servlet.WSServlet`) gemaakt moet worden.
+Verder moet de koppeling met de SOAP servlet (`WSServlet`) gemaakt moet worden.
 
     <listener>
     	<listener-class>com.sun.xml.ws.transport.http.servlet.WSServletContextListener</listener-class>
@@ -104,5 +104,16 @@ Verder moet de koppeling met de SOAP servlet (`com.sun.xml.ws.transport.http.ser
     	<servlet-name>jaxws-soap</servlet-name>
     	<servlet-class>com.sun.xml.ws.transport.http.servlet.WSServlet</servlet-class>
     </servlet>
+
+Daarnaast moet je ook aangegeven worden welke SEI gebruikt moet worden, dit doe je in `sun-jaxws.xml`. Hieronder is een voorbeeld opgenomen:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <endpoints
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    	xsi:schemaLocation="http://java.sun.com/xml/ns/jax-ws/ri/runtime
+    	 	http://docs.oracle.com/cd/E17802_01/webservices/webservices/docs/2.0/jaxws/sun-jaxws.xsd"
+    	xmlns="http://java.sun.com/xml/ns/jax-ws/ri/runtime" version="2.0">
+    	<endpoint name="ws-producer" implementation="nl.hu.iac.soap.wsproducer.PowerServiceImpl" url-pattern="/soap" />
+    </endpoints>
 
 ## Stap-6 Deployen
