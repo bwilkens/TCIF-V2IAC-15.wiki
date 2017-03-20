@@ -50,3 +50,4 @@ In de pom.xml moet je ook aangeven met welke versie van Java je werkt. Dat kan j
 
 ## Stap-3 Servlets configureren
 
+## Stap-4 WSDL en XSD
