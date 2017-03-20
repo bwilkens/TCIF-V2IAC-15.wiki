@@ -50,6 +50,7 @@ In de pom.xml moet je ook aangeven met welke versie van Java je werkt. Dat kan j
 Als je de `pom.xml` hebt aangepast moet je misschien binnen je IDE een maven `update project` uitvoeren.
 ## Stap-3 WSDL en XSD
 Maak een folder aan in de directory `src/main/webapp/WEB-INF` met de naam `wsdl`. Plaats in deze folder de `wsdl` en `xsd` bestanden. Op basis van deze bestanden, het contract, gaan we een interface en data klassen genereren met `JAXB` en `JAXWS`. De opdracht om dit te doen laten we door Maven uitvoeren. Hiervoor hebben we een Maven plugin nodig, de `jaxws-maven-plugin'. Gebruik onderstaande Maven configuratie als inpiratie.
+
     <plugin>
     	<groupId>org.jvnet.jax-ws-commons</groupId>
     	<artifactId>jaxws-maven-plugin</artifactId>
