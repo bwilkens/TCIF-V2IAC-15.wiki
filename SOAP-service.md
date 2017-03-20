@@ -11,6 +11,9 @@ Deze tutorial maakt inzichtelijk hoe je een SOAP webservice kan opzetten. Er wor
 * JDK Java 8
 
 Opzetten Maven web project vanaf scratch.
-Ga naar je workspace
+Ga naar je workspace open daar een cmd venster.
 
-    `Dit is code`
+    `mvn archetype:generate archetypeId=maven-archetype-webapp groupId=nl.hu.iac.soap artifactId=berend`
+
+    `mvn archetype:generate -DgroupId=nl.hu.iac.soap -DartifactId=soap_berend -DarchetypeArtifactId=maven-archetype-webapp -DinteractiveMode=false`
+
