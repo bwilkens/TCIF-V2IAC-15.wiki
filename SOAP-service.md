@@ -47,7 +47,7 @@ In de pom.xml moet je ook aangeven met welke versie van Java je werkt. Dat kan j
      		<target>1.8</target>
     	</configuration>
     </plugin>
-
+Als je de `pom.xml` hebt aangepast moet je misschien binnen je IDE een maven `update project` uitvoeren.
 ## Stap-3 WSDL en XSD
 Maak een source folder aan en plaats daar binnen 
 
