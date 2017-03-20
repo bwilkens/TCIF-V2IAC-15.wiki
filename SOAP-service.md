@@ -79,6 +79,10 @@ Maak een folder aan in de directory `src/main/webapp/WEB-INF` met de naam `wsdl`
     	</executions>
     </plugin>
 
+Standaard wordt deze plugin gekoppeld aan de `generate-source` binnen Maven. Als de opdracht
+   mvn clean install
+gegeven wordt de broncode gebouwd en de source gegenereerd.
+
 
 ## Stap-4 Servlets configureren
 
