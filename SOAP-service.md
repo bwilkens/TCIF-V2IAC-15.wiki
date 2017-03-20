@@ -23,6 +23,7 @@ Zorg dat je in de Maven pom.xml de juiste dependencies staan.
 * jaxws-rt (de SOAP Webservice runtime implementatie)
 
 Configuratie deel in de pom.xml:
+
     <dependency>
     	<groupId>javax.servlet</groupId>
     	<artifactId>servlet-api</artifactId>
@@ -32,5 +33,5 @@ Configuratie deel in de pom.xml:
     	<artifactId>jaxws-rt</artifactId>
     </dependency>
 
-
+Tekst?
 
