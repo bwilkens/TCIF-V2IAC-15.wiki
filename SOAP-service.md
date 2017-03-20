@@ -27,11 +27,26 @@ Configuratie deel in de pom.xml:
     <dependency>
     	<groupId>javax.servlet</groupId>
     	<artifactId>servlet-api</artifactId>
+    	<version>2.5</version>
+    	<scope>provided</scope>
     </dependency>
     <dependency>
     	<groupId>com.sun.xml.ws</groupId>
     	<artifactId>jaxws-rt</artifactId>
+    	<version>2.2.8</version>
     </dependency>
 
-Tekst?
+In de pom.xml moet je ook aangeven met welke versie van Java je werkt. Dat kan je doen via een Maven plugin. Dit xml element plaats je binnen `<build><plugins>`.
+
+    <plugin>
+    	<groupId>org.apache.maven.plugins</groupId>
+    	<artifactId>maven-compiler-plugin</artifactId>
+    	<version>3.5.1</version>
+    	<configuration>
+    		<source>1.8</source>
+     		<target>1.8</target>
+    	</configuration>
+    </plugin>
+
+## Stap-3 Servlets configureren
 
