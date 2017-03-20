@@ -48,6 +48,9 @@ In de pom.xml moet je ook aangeven met welke versie van Java je werkt. Dat kan j
     	</configuration>
     </plugin>
 
-## Stap-3 Servlets configureren
+## Stap-3 WSDL en XSD
+Maak een source folder aan en plaats daar binnen 
+
+## Stap-4 Servlets configureren
 
 ## Stap-4 WSDL en XSD
