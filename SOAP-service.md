@@ -80,10 +80,29 @@ Maak een folder aan in de directory `src/main/webapp/WEB-INF` met de naam `wsdl`
     </plugin>
 
 Standaard wordt deze plugin gekoppeld aan de `generate-source` binnen Maven. Als de opdracht
+
    mvn clean install
-gegeven wordt de broncode gebouwd en de source gegenereerd.
 
+gegeven wordt de broncode gebouwd en de source gegenereerd. Deze code komt dan terecht in `target/generated`. Zorg dat dit ook een source folder wordt, dan is het package `nl.hu.iac.soap.wsinterface` zichtbaar binnen de applicatie.
 
-## Stap-4 Servlets configureren
+## Stap-5 Servlets configureren
+In de `web.xml` moet geconfigureerd worden op welke URL geluisterd moet worden om de opdracht door te geven aan de SOAP servlet. Onderstaande code is hiervan een voorbeeld.
 
-## Stap-4 WSDL en XSD
+    <servlet-mapping>
+    	<servlet-name>jaxws-servlet</servlet-name>
+    	<url-pattern>/soap</url-pattern>
+    </servlet-mapping>
+
+Verder moet de koppeling met de SOAP servlet (`com.sun.xml.ws.transport.http.servlet.WSServlet`) gemaakt moet worden.
+
+    <listener>
+    	<listener-class>com.sun.xml.ws.transport.http.servlet.WSServletContextListener</listener-class>
+    </listener>
+    <servlet>
+    	<description>JAX-WS endpoint</description>
+    	<display-name>The JAX-WS servlet</display-name>
+    	<servlet-name>jaxws-soap</servlet-name>
+    	<servlet-class>com.sun.xml.ws.transport.http.servlet.WSServlet</servlet-class>
+    </servlet>
+
+## Stap-6 Deployen
